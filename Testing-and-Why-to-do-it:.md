@@ -120,31 +120,33 @@ To keep testing costs manageable, many companies opt for automating their testin
 
 # Performance Testing Success Metrics
 
-Before initiating testing, it is essential to clearly define critical metrics to gauge the success of your performance tests. In a BDD testing philosophy, these metrics should be conversed over and agreed on by the Three Amigos -- The Product Owner, The Tester, and The Developer. Some examples of parameters:
+Before initiating testing, it is essential to clearly define critical metrics to gauge the success of your performance tests. In a BDD testing philosophy, these metrics should be conversed over and agreed on by the Three Amigos -- The Product Owner, The Tester, and The Developer. 
 
-  *     Response times
-  *     Time spent by the processor on non-idle threads
-  *     Utilization of a computer's physical memory for processing
-  *     Network interface bandwidth in bits per second
-  *     Disk activity time with read/write requests
-  *     Bytes used by a process that cannot be shared with others (measuring memory leaks)
-  *     Virtual memory usage
-  *     Pages written or read to disk to resolve hardware page defects
-  *     Overall processing rate of faulty pages by the processor
-  *     Average number of hardware interruptions received/processed by the processor per second
-  *     Average read/write requests queued for the selected disk during a sampling interval
-  *     Length of the output packet queue
-  *     Total number of bytes sent/received by the interface per second
-  *     Rate at which a computer/network receives requests per second
-  *     Number of user requests satisfied by pooled connections
-  *     Maximum number of simultaneously active sessions
-  *     Number of SQL statements handled by cached data instead of expensive I/O operations
-  *     Number of access requests to a file on a Web server every second
-  *     Amount of data that can be restored at any time
-  *     Locking quality of tables and databases
-  *     Maximum wait times
-  *     Number of threads currently running/active
-  *     Return rate of unused memory in the system (garbage collector)
+Some examples of parameters:
+
+* Response times
+* Time spent by the processor on non-idle threads
+* Utilization of a computer's physical memory for processing
+* Network interface bandwidth in bits per second
+* Disk activity time with read/write requests
+* Bytes used by a process that cannot be shared with others (measuring memory leaks)
+* Virtual memory usage
+* Pages written or read to disk to resolve hardware page defects
+* Overall processing rate of faulty pages by the processor
+* Average number of hardware interruptions received/processed by the processor per second
+* Average read/write requests queued for the selected disk during a sampling interval
+* Length of the output packet queue
+* Total number of bytes sent/received by the interface per second
+* Rate at which a computer/network receives requests per second
+* Number of user requests satisfied by pooled connections
+* Maximum number of simultaneously active sessions
+* Number of SQL statements handled by cached data instead of expensive I/O operations
+* Number of access requests to a file on a Web server every second
+* Amount of data that can be restored at any time
+* Locking quality of tables and databases
+* Maximum wait times
+* Number of threads currently running/active
+* Return rate of unused memory in the system (garbage collector)
 
 # Why Automate Performance Testing?
 
