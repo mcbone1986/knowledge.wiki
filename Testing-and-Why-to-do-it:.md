@@ -2,11 +2,11 @@
 
 Performance testing is the process of assessing how well a system performs in terms of responsiveness and stability under specific workloads. These tests aim to evaluate speed, robustness, reliability, and the appropriate sizing of an application. Key performance indicators include:
 
-*     Browser, page, and network response times
-*     Server request processing times
-*     Acceptable concurrent user volumes
-*     Processor memory consumption
-*     Number and types of errors that may occur with the application
+* Browser, page, and network response times
+* Server request processing times
+* Acceptable concurrent user volumes
+* Processor memory consumption
+* Number and types of errors that may occur with the application
 
 _Performance testing_ encompasses various assessments to verify an application's speed, robustness, reliability, and proper sizing. It analyzes indicators such as browser, page, and network response times, server query processing time, acceptable concurrent user volumes, CPU memory consumption, and the types of errors that may arise during application use.
 
