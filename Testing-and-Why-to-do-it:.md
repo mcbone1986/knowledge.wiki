@@ -26,7 +26,7 @@ It's essential to consider the following for shaping a forward-thinking testing 
 *     What are the characteristics of effective performance testing?
 *     What are the performance testing success metrics?
 *     Why automate performance testing?
-*     Should we automate performance testing
+*     Should we automate performance testing? More importantly what process can we _not_ automate?
 *     How to automate performance testing?
 *     Why might it be useful to use specific performance testing tools, especially for those in DevOps?
 
