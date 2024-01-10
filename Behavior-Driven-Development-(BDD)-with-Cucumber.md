@@ -1,3 +1,5 @@
+****** things to do: Edit formatting *******
+
 # Focusing On Value
 
 BDD is:
