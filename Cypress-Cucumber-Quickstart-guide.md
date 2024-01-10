@@ -125,6 +125,12 @@ cypress
    * But: Something not happening.  
 ([source](https://cucumber.io/docs/gherkin/reference/))
 
+## Tips for Writing Features
+   * Write as if you were the end user and you understand the basics (you are not your grandma, you are mildly capable at using a computer)
+   * Keep your Steps (given, when, etc) to a maximum of 5 steps.  If you have to go over, re-evaluate your test.
+   * Use backgrounds when steps are repeated in the feature and keep them light as possible (i.e. I open the page).
+   * Go over features with product manager + developer to make sure the feature is worth testing. _COLLABORATION IS KEY TO AGILITY_
+
 ```
 Feature: The description of the feature goes here
 
