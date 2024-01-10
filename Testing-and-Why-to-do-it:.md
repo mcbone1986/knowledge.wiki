@@ -3,7 +3,6 @@
 Performance testing is the process of assessing how well a system performs in terms of responsiveness and stability under specific workloads. These tests aim to evaluate speed, robustness, reliability, and the appropriate sizing of an application. Key performance indicators include:
 
 *     Browser, page, and network response times
-      Server request processing times
 *     Server request processing times
 *     Acceptable concurrent user volumes
 *     Processor memory consumption
@@ -15,9 +14,9 @@ _Performance testing_ encompasses various assessments to verify an application's
 
 In essence, performance testing is crucial to ensure that your system not only meets the expected service levels in production but also delivers a positive user experience. Application performance stands as a pivotal factor influencing adoption, success, and overall productivity.
 
-Addressing performance issues in a live production environment can be prohibitively expensive. Hence, the optimization of a continuous performance testing strategy becomes pivotal for the success of an effective digital strategy.
+Addressing performance issues in a live production environment can be expensive AND harmful. Hence, the optimization of a continuous performance testing strategy becomes pivotal for the success of an effective digital strategy.
 
-Before embarking on the performance testing process, it's essential to consider the following for shaping a forward-thinking plan:
+It's essential to consider the following for shaping a forward-thinking testing plan:
 
 *     Why is system performance testing important?
 *     When is the right time to conduct performance testing?
