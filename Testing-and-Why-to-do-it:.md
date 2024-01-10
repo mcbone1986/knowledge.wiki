@@ -94,13 +94,13 @@ Bottlenecks are system obstructions that decrease overall application performanc
 
 While testing methodologies may vary, there is a generic framework to address the specific purpose of performance tests: ensuring proper functionality in diverse circumstances and identifying weaknesses.
 
-    ## 1.  Identify the Testing Environment:
+### Identify the Testing Environment:
     Before initiating the testing process, it's crucial to understand the details of the hardware, software, and network configurations in use. This comprehensive knowledge facilitates the identification of potential issues during testing. You can never ever _ever_ say 'Well it works on my machine'.
 
-    ## 2.  Identify Performance Acceptance Criteria:
+### Identify Performance Acceptance Criteria:
     Clearly define the success criteria for the application before conducting tests, recognizing that these criteria may vary across projects. When determining success criteria proves challenging, using a similar application as a benchmark is recommended.
 
-    ## 3.  Define Planning and Performance Testing Scenarios:
+### Define Planning and Performance Testing Scenarios:
     To execute reliable tests, determine how various types of users might interact with your application. Identifying key scenarios and data points is essential for conducting tests that mimic real-world conditions. The process includes:
         *  Setting up the testing environment
         *  Implementing test design
