@@ -18,17 +18,17 @@ Addressing performance issues in a live production environment can be expensive 
 
 It's essential to consider the following for shaping a forward-thinking testing plan:
 
-*     Why is system performance testing important?
-*     When is the right time to conduct performance testing?
-*     What are the different types of performance tests?
-*     What does performance testing measure?
-*     What is the process for performance testing?
-*     What are the characteristics of effective performance testing?
-*     What are the performance testing success metrics?
-*     Why automate performance testing?
-*     Should we automate performance testing? More importantly what process can we _not_ automate?
-*     How to automate performance testing?
-*     Why might it be useful to use specific performance testing tools, especially for those in DevOps?
+* Why is system performance testing important?
+* When is the right time to conduct performance testing?
+* What are the different types of performance tests?
+* What does performance testing measure?
+* What is the process for performance testing?
+* What are the characteristics of effective performance testing?
+* What are the performance testing success metrics?
+* Why automate performance testing?
+* Should we automate performance testing? More importantly what process can we _not_ automate?
+* How to automate performance testing?
+* Why might it be useful to use specific performance testing tools, especially for those in DevOps?
 
 # System Performance Testing - Is It Important?
 
